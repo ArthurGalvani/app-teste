@@ -73,7 +73,7 @@ with col1:
     # Espaço para Imagem 1
     # Substitua a URL abaixo pelo caminho da sua imagem ou URL pública
     st.image(
-        "https://via.placeholder.com/600x400?text=Processamento+de+Dados", 
+        "img.png", 
         caption="Processamento e Organização de Dados",
         use_container_width=True
     )
@@ -84,7 +84,7 @@ with col2:
     # Espaço para Imagem 2
     # Substitua a URL abaixo pelo caminho da sua imagem ou URL pública
     st.image(
-        "https://via.placeholder.com/600x400?text=Automacao+de+Processos", 
+        "img.png", 
         caption="Automação de Tarefas",
         use_container_width=True
     )
